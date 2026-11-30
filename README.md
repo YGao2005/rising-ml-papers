@@ -4,12 +4,13 @@ Every Monday: the ten recent machine-learning papers gaining the most momentum, 
 source-checked note on what each paper does. Compiled by
 [Scholar Feed](https://www.scholarfeed.org), which tracks 600k+ CS/AI/ML papers.
 
-**Latest: [2026-W48](issues/2026-W48.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w48) · [all issues](https://www.scholarfeed.org/rising)
+**Latest: [2026-W49](issues/2026-W49.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w49) · [all issues](https://www.scholarfeed.org/rising)
 
 ## Issues
 
 | Week | Theme | Web |
 |---|---|---|
+| [2026-W49](issues/2026-W49.md) | Checking agent work: verifiers, reward models and self-revising harnesses | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w49) |
 | [2026-W48](issues/2026-W48.md) | Agents measured against real work: spreadsheets, wet labs and robot arms | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w48) |
 | [2026-W47](issues/2026-W47.md) | Multilingual models, and agents aimed at science, labs and robots | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w47) |
 | [2026-W46](issues/2026-W46.md) | Agents tested on whole jobs, from physics research to chained coding requests | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w46) |
