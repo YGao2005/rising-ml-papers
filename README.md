@@ -4,12 +4,13 @@ Every Monday: the ten recent machine-learning papers gaining the most momentum, 
 source-checked note on what each paper does. Compiled by
 [Scholar Feed](https://www.scholarfeed.org), which tracks 600k+ CS/AI/ML papers.
 
-**Latest: [2026-W50](issues/2026-W50.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w50) · [all issues](https://www.scholarfeed.org/rising)
+**Latest: [2026-W51](issues/2026-W51.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w51) · [all issues](https://www.scholarfeed.org/rising)
 
 ## Issues
 
 | Week | Theme | Web |
 |---|---|---|
+| [2026-W51](issues/2026-W51.md) | Testing agents on real work, and training them on what fails | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w51) |
 | [2026-W50](issues/2026-W50.md) | Foundation models go domain-specific as agents get tested where code runs | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w50) |
 | [2026-W49](issues/2026-W49.md) | Checking agent work: verifiers, reward models and self-revising harnesses | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w49) |
 | [2026-W48](issues/2026-W48.md) | Agents measured against real work: spreadsheets, wet labs and robot arms | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w48) |
