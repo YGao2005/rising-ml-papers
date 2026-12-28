@@ -1,15 +1,16 @@
 # Rising ML papers
 
-Every Monday: the ten recent machine-learning papers gaining the most momentum, with a short,
+Every Monday: the ten recent machine-learning papers with the highest forecast impact, with a short,
 source-checked note on what each paper does. Compiled by
-[Scholar Feed](https://www.scholarfeed.org), which tracks 600k+ CS/AI/ML papers.
+[Scholar Feed](https://www.scholarfeed.org), which tracks 680,000+ CS/AI/ML papers.
 
-**Latest: [2026-W52](issues/2026-W52.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w52) · [all issues](https://www.scholarfeed.org/rising)
+**Latest: [2026-W53](issues/2026-W53.md)** · [on the web](https://www.scholarfeed.org/rising/2026-w53) · [all issues](https://www.scholarfeed.org/rising)
 
 ## Issues
 
 | Week | Theme | Web |
 |---|---|---|
+| [2026-W53](issues/2026-W53.md) | Agents that learn from failure, and better ways to check their work | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w53) |
 | [2026-W52](issues/2026-W52.md) | Agents enter the research loop: open physics problems, training tasks, audits | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w52) |
 | [2026-W51](issues/2026-W51.md) | Testing agents on real work, and training them on what fails | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w51) |
 | [2026-W50](issues/2026-W50.md) | Foundation models go domain-specific as agents get tested where code runs | [scholarfeed.org](https://www.scholarfeed.org/rising/2026-w50) |
